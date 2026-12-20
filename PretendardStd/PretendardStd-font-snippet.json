@@ -1,0 +1,19 @@
+{
+    "spec": 1,
+    "name": "Pretendard Std",
+    "previewText": "Pretendard Std is a variable font family suitable for cross-platform applications and multilingual typography. It provides enhanced text legibility without requiring further adjustments of scaling, letter-spacing, optical adjustments.",
+    "main": {
+        "ABCGintoNord-ExtraBold": "https://github.com/Rairof/Theme-Fonts/raw/main/PretendardStd/PretendardStd-ExtraBold.ttf?raw=1",
+        "ggsans-Bold": "https://github.com/Rairof/Theme-Fonts/raw/main/PretendardStd/PretendardStd-Bold.ttf?raw=1",
+        "ggsans-ExtraBold": "https://github.com/Rairof/Theme-Fonts/raw/main/PretendardStd/PretendardStd-ExtraBold.ttf?raw=1",
+        "ggsans-Medium": "https://github.com/Rairof/Theme-Fonts/raw/main/PretendardStd/PretendardStd-Medium.ttf?raw=1",
+        "ggsans-Normal": "https://github.com/Rairof/Theme-Fonts/raw/main/PretendardStd/PretendardStd-Regular.ttf?raw=1",
+        "ggsans-Semibold": "https://github.com/Rairof/Theme-Fonts/raw/main/PretendardStd/PretendardStd-SemiBold.ttf?raw=1",
+        "NotoSans-Bold": "https://github.com/Rairof/Theme-Fonts/raw/main/PretendardStd/PretendardStd-Bold.ttf?raw=1",
+        "NotoSans-ExtraBold": "https://github.com/Rairof/Theme-Fonts/raw/main/PretendardStd/PretendardStd-ExtraBold.ttf?raw=1",
+        "NotoSans-Medium": "https://github.com/Rairof/Theme-Fonts/raw/main/PretendardStd/PretendardStd-Medium.ttf?raw=1",
+        "NotoSans-Normal": "https://github.com/Rairof/Theme-Fonts/raw/main/PretendardStd/PretendardStd-Regular.ttf?raw=1",
+        "NotoSans-Semibold": "https://github.com/Rairof/Theme-Fonts/raw/main/PretendardStd/PretendardStd-SemiBold.ttf?raw=1",
+        "ggmono-Normal": "https://github.com/Rairof/Theme-Fonts/raw/main/PretendardStd/PretendardStd-Regular.ttf?raw=1"
+    }
+}
